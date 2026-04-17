@@ -1,0 +1,179 @@
+@import url('||#');
+
+:root {
+    --preto: #0f0f0f;
+    --dourado: #d4af37;
+    --laranja: #925e1d;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    color: var(--branco);
+    display: flex;
+    justify-content: center;
+}
+
+/* FUNDO */
+.background {
+    position: fixed;
+    inset: 0;
+    background:
+        linear-gradient(rgba(15, 15, 15, 0.85),
+            rgba(15, 15, 15, 0.95)),
+        url("apple.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+/* CONTAINER */
+.container {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 20px;
+}
+
+/* PERFIL */
+.perfil {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.perfil img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    padding: 5px;
+    background: linear-gradient(135deg, var(--dourado), var(--laranja));
+    box-shadow: 0 0 30px rgba(212, 175, 55, 0.4);
+}
+
+.perfil h1 {
+    margin-top: 18px;
+    font-size: 26px;
+    color: var(--dourado);
+}
+
+.perfil p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+/* BOTÕES */
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    padding: 16px;
+    border-radius: 14px;
+    text-align: center;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--preto);
+    background: linear-gradient(135deg, var(--laranja), var(--dourado));
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 16px 40px rgba(212, 175, 55, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+/* OUTLINE */
+.btn.outline {
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--dourado);
+    border: 1px solid rgba(212, 175, 55, 0.6);
+    backdrop-filter: blur(8px);
+}
+
+.btn.outline:hover {
+    background: rgba(212, 175, 55, 0.12);
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(160deg, #d4af37, #ff8c00);
+    color: var(--preto);
+    padding: 25px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 25px 55px rgba(0, 0, 0, 0.5);
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.card {
+  background: linear-gradient(160deg, #d4af37, #ff8c00);
+  color: #0f0f0f;
+  padding: 32px 26px;
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 14px;
+}
+
+.card p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.container {
+    padding: 28px 18px 40px;
+}
+
+.btn {
+    font-size: 16px;
+}
+
+.carousel {
+  margin-top: 35px;
+  overflow: hidden;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-track img {
+  min-width: 92%;
+  height: 240px; /* 🔥 AQUI É O PRINCIPAL */
+  object-fit: cover;
+  border-radius: 26px;
+  scroll-snap-align: center;
+  box-shadow: 0 25px 55px rgba(0,0,0,0.55);
+}
